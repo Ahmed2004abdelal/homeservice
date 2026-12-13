@@ -1,0 +1,8 @@
+launcher_icons:
+  image_path: "assets/images/launcher-icon.png"
+  android: 
+    generate: true
+    # background_color: "#ffffff"
+  ios:
+    generate: true
+    # background_color: "#ffffff"
